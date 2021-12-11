@@ -6,6 +6,10 @@ The documentation on Raspberry PI can be found [here](https://www.raspberrypi.co
 
 ## Pins Connection to Raspberry PI Zero W
 The Pin numbering of PI can be found [here](https://pi4j.com/1.2/pins/model-zerow-rev1.html)
-![https://raw.githubusercontent.com/tyleona00/ECE-4180-Project-uLCD-Driver/main/Pics/Pin_Connection.png](Here) is the pins connection.
 
-## 
+[Here](https://raw.githubusercontent.com/tyleona00/ECE-4180-Project-uLCD-Driver/main/Pics/Pin_Connection.png) is the pins connection.
+
+## Print words to uLCD
+
+## Acknowledgment
+This project is largely based on the uLCD [library](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/) for mbed.
