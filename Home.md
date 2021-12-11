@@ -1,15 +1,11 @@
 # Welcome to the ECE-4180-Project-uLCD-Driver wiki! 
-This document intends to describe how to print words to uLCD using Raspberry Pi Zero W through its Serial port.
+This document intends to describe how to print words to uLCD using Raspberry PI Zero W through its Serial port. This project is done by Yue Teng and Huang Yao.
 
 A short description on uLCD can be found [here](https://os.mbed.com/users/4180_1/notebook/ulcd-144-g2-128-by-128-color-lcd/).
 The documentation on Raspberry PI can be found [here](https://www.raspberrypi.com/documentation/computers/).
 
-# Connection to Raspberry Pi Zero W
-uLCD pins <----> Raspberry Pi Zero W pins
-5V        <----> ANY 5V pin on PI
-GND <----> GND
-TX  RXD 
-RX TXD
-RESET Pin18
+## Pins Connection to Raspberry PI Zero W
+The Pin numbering of PI can be found [here](https://pi4j.com/1.2/pins/model-zerow-rev1.html)
+![https://raw.githubusercontent.com/tyleona00/ECE-4180-Project-uLCD-Driver/main/Pics/Pin_Connection.png](Here) is the pins connection.
 
-Using this extended cable, 
+## 
