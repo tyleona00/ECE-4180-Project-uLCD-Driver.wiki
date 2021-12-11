@@ -9,7 +9,12 @@ The Pin numbering of PI can be found [here](https://pi4j.com/1.2/pins/model-zero
 
 [Here](https://raw.githubusercontent.com/tyleona00/ECE-4180-Project-uLCD-Driver/main/Pics/Pin_Connection.png) is the pins connection.
 
-## Print words to uLCD
+## Instruction on Printing Words to uLCD
+1. Connect uLCD to Raspberry PI according to the connection above.
+2. 
+
+## Project Idea
+Since Raspberry PI is another popular embedded system, we want to explore more of its functions. We know that mbed can interact with other hardware such as uLCD through its serial port. We therefore came up with the idea to write a uLCD driver for Raspberry PI through PI’s serial port.
 
 ## Acknowledgment
 This project is largely based on the uLCD [library](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/) for mbed.
