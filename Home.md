@@ -30,7 +30,7 @@ To build and execute your program:
 3. Execute with "sudo ./main".
 
 ## Helloworld Demo
-
+![Helloworld](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/Pics/Helloworld.jpg)
 Print "helloworld" to uLCD in 2x font. Demo code can be found [here](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/HelloWorld.cpp).
 
 ## Acknowledgment
