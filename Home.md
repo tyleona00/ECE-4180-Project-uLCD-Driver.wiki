@@ -22,15 +22,16 @@ To use this library:
 
 Before building your program:
 1. Connect uLCD to Raspberry PI according to the connection above.
-2. Disable serial login shell and enable serial interface by following [this instruction](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
+2. Disable serial login shell and enable serial interface by following [this instruction](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os).
 
 To build and execute your program:
-1. Change directory to your work directory in terminal
+1. Change directory to your work directory in terminal.
 2. Compile your program with "gcc -Wall -pthread -o main *.cpp -lpigpio -lrt" for C or "g++ -Wall -pthread -o main *.cpp -lpigpio -lrt" for C++.
-3. Execute with "sudo ./main"
+3. Execute with "sudo ./main".
 
 ## Helloworld Demo
 
+Print "helloworld" to uLCD in 2x font. Demo code can be found [here](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/HelloWorld.cpp).
 
 ## Acknowledgment
 This uLCD-4DGL library for Raspberry Pi Zero W is modified from the uLCD-4DGL [library](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/) for mbed.
