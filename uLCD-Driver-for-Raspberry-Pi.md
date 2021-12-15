@@ -1,8 +1,8 @@
-# Welcome to the ECE-4180-Project-uLCD-Driver wiki! 
+
 ![The uLCD-144-G2 uLCD board from 4D Systems](https://os.mbed.com/media/uploads/4180_1/8185.png)  
 The uLCD-144-G2 uLCD board from 4D Systems  
 
-This wiki page explains how to print to the uLCD-144-G2 board from Raspberry PI Zero W through serial communications. This project is done by Yue Teng and Huang Yao.
+This wiki page explains how to print to the uLCD-144-G2 board from Raspberry Pi Zero W through serial communications. This project is done by Yue Teng and Huang Yao.
 
 A short description on uLCD can be found [here](https://os.mbed.com/users/4180_1/notebook/ulcd-144-g2-128-by-128-color-lcd/).
 The documentation on Raspberry PI can be found [here](https://www.raspberrypi.com/documentation/computers/).
