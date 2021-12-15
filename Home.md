@@ -1,4 +1,4 @@
-
+## uLCD Driver for Raspberry Pi
 ![The uLCD-144-G2 uLCD board from 4D Systems](https://os.mbed.com/media/uploads/4180_1/8185.png)  
 The uLCD-144-G2 uLCD board from 4D Systems  
 
@@ -16,12 +16,20 @@ This project aims to provide a open-source low-cost LCD solution for the Debian-
 The Pin numbering of Raspberry Pi Zero W can be found [here](https://pi4j.com/1.2/pins/model-zerow-rev1.html)
 
 ## Instructions
+To use this library:
+1. Download uLCD_4DGL.h, uLCD_4DGL_Graphics.cpp, uLCD_4DGL_Media.cpp, uLCD_4DGL_Text.cpp, and uLCD_4DGL_main.cpp to your work directory.
+2. Include "uLCD_4DGL.h" in your .c/.cpp file
+
 Before building your program:
 1. Connect uLCD to Raspberry PI according to the connection above.
 2. Disable serial login shell and enable serial interface by following [this instruction](https://www.abelectronics.co.uk/kb/article/1035/serial-port-setup-in-raspberry-pi-os)
 
-To build your program:
-1. Download the 
+To build and execute your program:
+1. Change directory to your work directory in terminal
+2. Compile your program with "gcc -Wall -pthread -o main *.cpp -lpigpio -lrt" for C or "g++ -Wall -pthread -o main *.cpp -lpigpio -lrt" for C++.
+3. Execute with "sudo ./main"
+
+## Helloworld Demo
 
 
 ## Acknowledgment
