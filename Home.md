@@ -9,7 +9,7 @@ The documentation on Raspberry PI can be found [here](https://www.raspberrypi.co
 
 
 ## Project Idea
-This project aims to provide a open-source low-cost LCD solution for the Debian-based Raspberry Pi OS. The uLCD-144-G2 uLCD board is included in the ECE 4180 parts kit, so future 4180 students can display images or graphics, or print debug messages on a uLCD board at no extra cost with our uLCD-4DGL library when developing Raspberry Pi programs.
+This project aims to provide a open-source low-cost LCD solution for the Debian-based Raspberry Pi OS. The uLCD-144-G2 uLCD board is included in the ECE 4180 parts kit, so future 4180 students can display images or graphics, or print debug messages on a uLCD board at no extra cost with our uLCD-4DGL library when developing Raspberry Pi programs. This library uses the mini UART on Raspberry Pi Zero W for serial communication with the uLCD board.
 
 ## Pin Connections
 ![Pin connection](https://raw.githubusercontent.com/tyleona00/ECE-4180-Project-uLCD-Driver/main/Pics/Pin_Connection.png)  
@@ -30,8 +30,12 @@ To build and execute your program:
 3. Execute with "sudo ./main".
 
 ## Helloworld Demo
-![Helloworld](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/Pics/Helloworld.jpg)
-Print "helloworld" to uLCD in 2x font. Demo code can be found [here](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/HelloWorld.cpp).
+![Helloworld](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/Pics/Helloworld.jpg)  
+Prints "helloworld" to uLCD in 2x font. Demo code can be found [here](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/HelloWorld.cpp).
+
+## Graphics and Image Demo
+[Link to demo video](https://youtu.be/25nRmoWS9jM)  
+In this demo, the baud rate is increased to 115200, which is the highest value that the library currently supports. Then, it prints "helloworld" in 2x font as well as some basic graphics. Finally, it loads an image on the uLCD. Please refer to this [tutorial](https://docs.4dsystems.com.au/app-note/4D-AN-00085) for loading images from the uSD card mounted to the display. Demo code can be found   
 
 ## Acknowledgment
 This uLCD-4DGL library for Raspberry Pi Zero W is modified from the uLCD-4DGL [library](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/) for mbed.
