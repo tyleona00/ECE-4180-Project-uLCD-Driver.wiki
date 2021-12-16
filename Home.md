@@ -18,7 +18,7 @@ The Pin numbering of Raspberry Pi Zero W can be found [here](https://pi4j.com/1.
 ## Instructions
 To use this library:
 1. Download uLCD_4DGL.h, uLCD_4DGL_Graphics.cpp, uLCD_4DGL_Media.cpp, uLCD_4DGL_Text.cpp, and uLCD_4DGL_main.cpp to your work directory.
-2. Include "uLCD_4DGL.h" in your .c/.cpp file
+2. Include "uLCD_4DGL.h" in your .c/.cpp file.
 
 Before building your program:
 1. Connect uLCD to Raspberry PI according to the connection above.
