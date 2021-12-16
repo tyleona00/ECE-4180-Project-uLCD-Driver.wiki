@@ -35,7 +35,7 @@ Prints "helloworld" to uLCD in 2x font. Demo code can be found [here](https://gi
 
 ## Graphics and Image Demo
 [Link to demo video](https://youtu.be/25nRmoWS9jM)  
-In this demo, the baud rate is increased to 115200, which is the highest value that the library currently supports. Then, it prints "helloworld" in 2x font as well as some basic graphics. Finally, it loads an image on the uLCD. Please refer to this [tutorial](https://docs.4dsystems.com.au/app-note/4D-AN-00085) for loading images from the uSD card mounted to the display. Demo code can be found   
+In this demo, the baud rate is increased to 115200, which is the highest value that the library currently supports. Then, it prints "helloworld" in 2x font as well as some basic graphics. Finally, it loads an image on the uLCD. Please refer to this [tutorial](https://docs.4dsystems.com.au/app-note/4D-AN-00085) for loading images from the uSD card mounted to the display. Demo code can be found [here](https://github.com/tyleona00/ECE-4180-Project-uLCD-Driver/blob/main/main.cpp).  
 
 ## Acknowledgment
 This uLCD-4DGL library for Raspberry Pi Zero W is modified from the uLCD-4DGL [library](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/) for mbed.
